@@ -74,6 +74,15 @@ In a multiplayer game, let the server roll. The page only needs the code.
 - **No clock and no `Math.random`.** The same seed gives the same item on every machine.
 - **No dependencies**, and no canvas until you draw.
 
+## Games made with item-gen
+
+These are my own games. Play one to see what the kit does in a real game.
+
+| Game | What item-gen does in it | Play |
+|---|---|---|
+| **[Deckfire](https://multipirates.com/deckfire/about?utm_source=github&utm_medium=referral&utm_campaign=item-gen-readme)** | Every gun, helmet, armor, shield and pocket item in a match, and what falls after it | Free, in the browser |
+| **[MultiPirates](https://multipirates.com/canopy-down?utm_source=github&utm_medium=referral&utm_campaign=item-gen-readme)** | What the people on the street and the crew at the dock wear and carry | Free, in the browser |
+
 ## Why this exists
 
 My games needed loot: something to find, compare, equip and sell, that looks like it was drawn for that game. I make it myself, and Claude helps me build it faster. Several of my games want the same guns, so here it is on its own. Use it, take it apart, tell me what is missing.
