@@ -6,6 +6,8 @@
 
 ![Thirty-nine items: every kind, by six makers' styles, with their rarity as a coloured line](docs/hero.png)
 
+**[Try it in your browser](https://radvangames.com/tools/item-gen/lab?utm_source=github&utm_medium=referral&utm_campaign=item-gen-readme)**: the Item Studio, no install. Roll an item, pick its kind, maker, level and rarity, dress a person, stock a shop, and download a PNG.
+
 **Use it**: copy [`bundle/item-gen.js`](bundle/item-gen.js) into your game. Nothing to install, MIT.
 
 ```js
