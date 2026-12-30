@@ -1,0 +1,59 @@
+{
+  "name": "item-gen",
+  "version": "0.1.0",
+  "description": "A pixel art procedural generator for game items: guns, helmets, armor, boots, shields and pocket items from a seed, hand-crafted part by part, with names, stats, rarities and traits. No runtime dependencies.",
+  "keywords": [
+    "pixel-art",
+    "items",
+    "loot",
+    "rpg",
+    "inventory",
+    "procedural-generation",
+    "gamedev",
+    "weapons",
+    "sprites",
+    "generator"
+  ],
+  "author": "Philip Radvan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pradvan/item-gen.git"
+  },
+  "homepage": "https://github.com/pradvan/item-gen#readme",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "source": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "bundle",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.build.json",
+    "build:demo": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bundle": "node scripts/bundle.mjs",
+    "images": "node scripts/bundle.mjs && node scripts/images.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "canvas": "^3.2.3",
+    "typescript": "^5.6.0",
+    "vite": "^8.1.5",
+    "vitest": "^5.1.0"
+  }
+}
