@@ -18,7 +18,7 @@ draw(ctx, picture(loot), 0, 0, 4);             // 32 x 32 pixels, here at 4 time
 save(loot.code);                               // "1.repeater.8.rare.corp.k3f9x2": the whole item in one short word
 ```
 
-One of my pixel art kits: [avatar-gen](https://github.com/pradvan/avatar-gen) draws the people who carry these, [ship-gen](https://github.com/pradvan/ship-gen) the ships they come on and [cockpit-gen](https://github.com/pradvan/cockpit-gen) the cockpits they fly from.
+One of my pixel art kits: [avatar-gen](https://github.com/pradvan/avatar-gen) draws the people who carry these, [ship-gen](https://github.com/pradvan/ship-gen) the ships they come on and [cockpit-gen](https://github.com/pradvan/cockpit-gen) the cockpits they fly from. All of them are on [radvangames.com/tools](https://radvangames.com/tools?utm_source=github&utm_medium=referral&utm_campaign=item-gen-readme).
 
 ## What it makes
 
